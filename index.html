@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChefSecure Annual Convergence Brief 2026 — Finance Industry Focus</title>
+<style>
+  :root {
+    --red: #C0392B;
+    --orange: #E67E22;
+    --yellow: #F1C40F;
+    --green: #27AE60;
+    --blue: #2980B9;
+    --dark: #1A1A2E;
+    --slate: #2C3E50;
+    --mid: #566573;
+    --light: #ECF0F1;
+    --white: #FFFFFF;
+    --gold: #D4AC0D;
+    --finance: #1A3A5C;
+    --finance-light: #2E6DA4;
+    --finance-accent: #5DADE2;
+    --border: #D5D8DC;
+    --font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font); background: #F4F6F8; color: var(--slate); font-size: 14px; line-height: 1.6; }
+
+  /* ═══════════════════════════════════════════
+     HEADER BANNER
+  ═══════════════════════════════════════════ */
+  .header-banner {
+    background: var(--dark);
+    color: var(--white);
+    padding: 28px 40px 20px;
+    border-bottom: 4px solid var(--red);
+  }
+  .header-inner { max-width: 1200px; margin: 0 auto; }
+  .brand-row { display: flex; align-items: center; gap: 16px; margin-bottom: 10px; }
+  .brand-logo {
+    width: 48px; height: 48px; background: var(--red);
+    border-radius: 8px; display: flex; align-items: center; justify-content: center;
+    font-size: 22px; font-weight: 900; color: white; letter-spacing: -1px; flex-shrink: 0;
+  }
+  .brand-title { font-size: 26px; font-weight: 700; letter-spacing: -0.5px; }
+  .brand-sub { font-size: 12px; color: #A0A0B0; margin-top: 2px; letter-spacing: 1px; text-transform: uppercase; }
+  .header-meta { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 14px; font-size: 12px; color: #A0A0B0; }
+  .header-meta span { display: flex; align-items: center; gap: 6px; }
+  .meta-badge {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+    padding: 4px 12px; border-radius: 20px; font-size: 12px;
+  }
+  .meta-badge.finance { background: var(--finance); border-color: var(--finance-light); color: var(--finance-accent); }
+  .coverage-warning {
+    background: rgba(241,196,15,0.12); border: 1px solid rgba(241,196,15,0.35);
+    border-radius: 6px; padding: 8px 14px; margin-top: 14px; font-size: 11px;
+    color: #F1C40F;
+  }
+
+  /* ═══════════════════════════════════════════
+     NAVIGATION
+  ═══════════════════════════════════════════ */
+  .sticky-nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--slate); border-bottom: 2px solid var(--finance);
+    padding: 0 40px;
+  }
+  .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; gap: 0; overflow-x: auto; }
+  .nav-inner a {
+    display: inline-block; padding: 12px 18px; font-size: 12px; font-weight: 600;
+    color: #A0A0B0; text-decoration: none; white-space: nowrap; letter-spacing: 0.5px;
+    text-transform: uppercase; border-bottom: 3px solid transparent; transition: all 0.2s;
+  }
+  .nav-inner a:hover { color: var(--white); border-bottom-color: var(--finance-accent); }
+  .nav-inner a.active { color: var(--finance-accent); border-bottom-color: var(--finance-accent); }
+
+  /* ═══════════════════════════════════════════
+     MAIN LAYOUT
+  ═══════════════════════════════════════════ */
+  .main { max-width: 1200px; margin: 0 auto; padding: 32px 40px; }
+  section { margin-bottom: 48px; }
+  .section-header {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
+    padding-bottom: 12px; border-bottom: 2px solid var(--border);
+  }
+  .section-icon {
+    width: 32px; height: 32px; border-radius: 6px; display: flex;
+    align-items: center; justify-content: center; font-size: 16px; flex-shrink: 0;
+  }
+  .section-title { font-size: 18px; font-weight: 700; color: var(--dark); }
+  .section-sub { font-size: 12px; color: var(--mid); margin-top: 2px; }
+
+  /* ═══════════════════════════════════════════
+     CONVERGENCE RIBBON
+  ═══════════════════════════════════════════ */
+  .convergence-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 16px; margin-bottom: 24px;
+  }
+  .conv-card {
+    background: var(--white); border-radius: 10px; padding: 20px;
+    border-left: 4px solid var(--red); box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    position: relative;
+  }
+  .conv-card.strong { border-left-color: var(--orange); }
+  .conv-card.emerging { border-left-color: var(--yellow); }
+  .conv-card-head { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
+  .conv-card-title { font-size: 14px; font-weight: 700; color: var(--dark); flex: 1; padding-right: 12px; line-height: 1.3; }
+  .evidence-badge {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 3px 10px; border-radius: 20px; font-size: 10px; font-weight: 700;
+    white-space: nowrap; letter-spacing: 0.5px; flex-shrink: 0;
+  }
+  .badge-universal { background: #FDEDEC; color: var(--red); }
+  .badge-strong { background: #FEF5E7; color: var(--orange); }
+  .badge-emerging { background: #FEFDE7; color: #B7950B; }
+  .conv-card-body { font-size: 12px; color: var(--mid); line-height: 1.5; margin-bottom: 12px; }
+  .conv-card-foot { display: flex; justify-content: space-between; align-items: center; }
+  .report-count { font-size: 11px; color: var(--mid); }
+  .report-count strong { color: var(--dark); }
+  .time-badge {
+    font-size: 10px; font-weight: 700; padding: 3px 8px; border-radius: 4px;
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+  .time-week { background: #FDEDEC; color: var(--red); }
+  .time-quarter { background: #FEF5E7; color: var(--orange); }
+  .time-year { background: #EAF2FF; color: var(--blue); }
+
+  /* ═══════════════════════════════════════════
+     ALL-INDUSTRIES TABLE
+  ═══════════════════════════════════════════ */
+  .table-wrap { overflow-x: auto; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
+  table { width: 100%; border-collapse: collapse; background: var(--white); }
+  thead { background: var(--dark); color: var(--white); }
+  thead th { padding: 12px 16px; text-align: left; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; white-space: nowrap; }
+  tbody tr:nth-child(even) { background: #F8F9FA; }
+  tbody td { padding: 12px 16px; font-size: 13px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tbody tr:hover { background: #EAF2FF; }
+  .sev-critical { color: var(--red); font-weight: 700; }
+  .sev-high { color: var(--orange); font-weight: 700; }
+  .sev-medium { color: #B7950B; font-weight: 700; }
+  .sev-low { color: var(--mid); }
+
+  /* ═══════════════════════════════════════════
+     FINANCE INDUSTRY SECTION
+  ═══════════════════════════════════════════ */
+  .industry-banner {
+    background: linear-gradient(135deg, var(--finance) 0%, #0D2137 100%);
+    border-radius: 12px; padding: 24px 28px; margin-bottom: 24px; color: var(--white);
+    border: 1px solid var(--finance-light);
+  }
+  .industry-banner h2 { font-size: 22px; font-weight: 700; margin-bottom: 6px; color: var(--finance-accent); }
+  .industry-banner p { font-size: 13px; color: #A8D4F5; line-height: 1.6; }
+  .stats-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+  .stat-pill {
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px; padding: 10px 16px; text-align: center; min-width: 130px; flex: 1;
+  }
+  .stat-pill .num { font-size: 22px; font-weight: 800; color: var(--finance-accent); }
+  .stat-pill .lbl { font-size: 10px; color: #A8D4F5; margin-top: 2px; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  .top3-box {
+    background: var(--white); border-radius: 10px; padding: 20px 24px;
+    border-left: 5px solid var(--finance); box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    margin-bottom: 20px;
+  }
+  .top3-box h3 { font-size: 14px; font-weight: 700; color: var(--finance); margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .action-item { display: flex; gap: 12px; margin-bottom: 14px; align-items: flex-start; }
+  .action-num {
+    width: 26px; height: 26px; border-radius: 50%; background: var(--finance);
+    color: white; font-size: 12px; font-weight: 800; display: flex;
+    align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px;
+  }
+  .action-text { flex: 1; }
+  .action-title { font-size: 13px; font-weight: 700; color: var(--dark); margin-bottom: 3px; }
+  .action-desc { font-size: 12px; color: var(--mid); line-height: 1.5; }
+  .action-tags { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+  .tag {
+    font-size: 10px; padding: 2px 8px; border-radius: 4px; font-weight: 600; letter-spacing: 0.3px;
+  }
+  .tag-reg { background: #EAF2FF; color: var(--blue); }
+  .tag-ops { background: #EBF5FB; color: #1A5276; }
+  .tag-week { background: #FDEDEC; color: var(--red); }
+  .tag-quarter { background: #FEF5E7; color: #884200; }
+
+  /* ═══════════════════════════════════════════
+     THREE-LENS PANELS
+  ═══════════════════════════════════════════ */
+  .lens-tabs { display: flex; gap: 0; margin-bottom: 0; border-radius: 8px 8px 0 0; overflow: hidden; }
+  .lens-tab {
+    flex: 1; padding: 12px 16px; font-size: 12px; font-weight: 700;
+    text-align: center; cursor: pointer; border: none; transition: all 0.2s;
+    text-transform: uppercase; letter-spacing: 0.5px;
+  }
+  .lens-tab.ops { background: #1A3A5C; color: var(--finance-accent); }
+  .lens-tab.board { background: #1A2C1A; color: #82E0AA; }
+  .lens-tab.reg { background: #2C1A3A; color: #C39BD3; }
+  .lens-tab:hover { filter: brightness(1.2); }
+  .lens-panel { background: var(--white); border-radius: 0 0 8px 8px; padding: 24px; border: 1px solid var(--border); border-top: none; margin-bottom: 24px; }
+  .lens-section { margin-bottom: 20px; }
+  .lens-section h4 { font-size: 13px; font-weight: 700; color: var(--dark); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+  .lens-section h4 span { font-size: 16px; }
+  .lens-item { display: flex; gap: 10px; margin-bottom: 10px; }
+  .lens-bullet {
+    width: 6px; height: 6px; border-radius: 50%; background: var(--finance-light);
+    flex-shrink: 0; margin-top: 6px;
+  }
+  .lens-item-text { font-size: 13px; color: var(--slate); line-height: 1.5; }
+  .ttp-box {
+    background: #F0F3F4; border-radius: 6px; padding: 12px 16px; margin-top: 8px;
+    font-family: monospace; font-size: 12px; color: var(--slate);
+  }
+  .ttp-row { display: flex; gap: 8px; margin-bottom: 6px; align-items: center; }
+  .ttp-id { background: var(--finance); color: white; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .ttp-name { color: var(--mid); font-size: 12px; }
+  .financial-impact {
+    background: linear-gradient(135deg, #1A2C1A, #0D3316);
+    border-radius: 8px; padding: 18px 20px; color: white;
+  }
+  .financial-impact h4 { color: #82E0AA; margin-bottom: 12px; font-size: 13px; }
+  .impact-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); font-size: 13px; }
+  .impact-row:last-child { border-bottom: none; }
+  .impact-row .lbl { color: #A9DFBF; }
+  .impact-row .val { font-weight: 700; color: white; }
+  .reg-matrix table { width: 100%; }
+  .reg-row-head { background: #2C1A3A; color: white; }
+  .reg-chip { font-size: 10px; padding: 3px 8px; border-radius: 4px; font-weight: 700; }
+  .reg-chip.dora { background: #6C3483; color: white; }
+  .reg-chip.nis2 { background: #1A5276; color: white; }
+  .reg-chip.gdpr { background: #145A32; color: white; }
+  .reg-chip.sec { background: #7B241C; color: white; }
+  .reg-chip.ffiec { background: #784212; color: white; }
+
+  /* ═══════════════════════════════════════════
+     DELTA TABLE
+  ═══════════════════════════════════════════ */
+  .delta-up { color: var(--red); font-weight: 700; }
+  .delta-same { color: var(--mid); }
+  .delta-down { color: var(--green); font-weight: 700; }
+
+  /* ═══════════════════════════════════════════
+     METHODOLOGY FOOTER
+  ═══════════════════════════════════════════ */
+  .methodology { background: var(--dark); color: #A0A0B0; padding: 32px 40px; margin-top: 48px; }
+  .meth-inner { max-width: 1200px; margin: 0 auto; }
+  .meth-title { color: var(--white); font-size: 16px; font-weight: 700; margin-bottom: 20px; border-bottom: 1px solid #333; padding-bottom: 12px; }
+  .meth-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .meth-section h4 { color: #D0D0E0; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+  .meth-report { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; padding-bottom: 10px; border-bottom: 1px solid #2A2A3E; }
+  .meth-report:last-child { border-bottom: none; }
+  .meth-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); flex-shrink: 0; margin-top: 5px; }
+  .meth-dot.na { background: var(--red); }
+  .meth-report-info { flex: 1; }
+  .meth-report-name { font-size: 12px; color: var(--white); font-weight: 600; }
+  .meth-report-meta { font-size: 11px; color: #6A6A7A; margin-top: 2px; }
+  .meth-report-meta a { color: #5D8FBF; text-decoration: none; }
+  .meth-report-meta a:hover { text-decoration: underline; }
+  .footer-bar {
+    background: #0D0D1A; padding: 16px 40px; text-align: center;
+    font-size: 11px; color: #5A5A6A; border-top: 1px solid #1A1A2E;
+  }
+  .footer-bar strong { color: #8080A0; }
+
+  /* ═══════════════════════════════════════════
+     UTILITIES
+  ═══════════════════════════════════════════ */
+  .callout {
+    background: #FEF9E7; border-left: 4px solid var(--yellow);
+    border-radius: 0 6px 6px 0; padding: 12px 16px; margin: 16px 0; font-size: 13px;
+  }
+  .callout.red { background: #FDEDEC; border-left-color: var(--red); }
+  .callout.blue { background: #EAF2FF; border-left-color: var(--blue); }
+  .callout.green { background: #EAFAF1; border-left-color: var(--green); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 768px) {
+    .main { padding: 20px; }
+    .header-banner { padding: 20px; }
+    .two-col { grid-template-columns: 1fr; }
+    .meth-grid { grid-template-columns: 1fr; }
+    .stats-row .stat-pill { min-width: 100px; }
+  }
+  @media print {
+    .sticky-nav { display: none; }
+    .header-banner { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HEADER BANNER
+═══════════════════════════════════════════════════════════ -->
+<header class="header-banner">
+  <div class="header-inner">
+    <div class="brand-row">
+      <div class="brand-logo">CS</div>
+      <div>
+        <div class="brand-title">ChefSecure Annual Convergence Brief</div>
+        <div class="brand-sub">Cross-Report Threat Intelligence Synthesis</div>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span class="meta-badge">📅 Coverage Year: 2026 Edition</span>
+      <span class="meta-badge">📊 Data Period: Nov 2023 – Dec 2025</span>
+      <span class="meta-badge">📑 14 Reports Consulted</span>
+      <span class="meta-badge">🔍 6 Universal Findings</span>
+      <span class="meta-badge finance">🏦 Finance Industry Spotlight</span>
+      <span class="meta-badge">🗓️ Generated: May 12, 2026</span>
+    </div>
+    <div class="coverage-warning">
+      ⚠️ <strong>Methodology note:</strong> This brief synthesizes 2025- and 2026-edition reports. Data collection periods vary by publisher; most cover incidents from November 2023 through October/December 2025. Findings attributed to each source reflect the publisher's own stated coverage window.
+    </div>
+  </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="sticky-nav">
+  <div class="nav-inner">
+    <a href="#convergence" class="active">Convergence</a>
+    <a href="#master-table">All Industries</a>
+    <a href="#finance">Finance Spotlight</a>
+    <a href="#finance-actions">Immediate Actions</a>
+    <a href="#ops-lens">Operational</a>
+    <a href="#board-lens">Board</a>
+    <a href="#reg-lens">Regulatory</a>
+    <a href="#methodology">Methodology</a>
+  </div>
+</nav>
+
+<main class="main">
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 1: CONVERGENCE RIBBON
+═══════════════════════════════════════════════════════════ -->
+<section id="convergence">
+  <div class="section-header">
+    <div class="section-icon" style="background:#FDEDEC;">🔴</div>
+    <div>
+      <div class="section-title">Universal Convergence Findings</div>
+      <div class="section-sub">What every consulted report independently concluded — sorted by evidence strength, then urgency</div>
+    </div>
+  </div>
+
+  <div class="convergence-grid">
+
+    <!-- CF-01 -->
+    <div class="conv-card">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-01 &nbsp;Credential Theft &amp; Identity Attacks Are the Primary Entry Vector</div>
+        <span class="evidence-badge badge-universal">🔴 Universal</span>
+      </div>
+      <div class="conv-card-body">Stolen credentials, infostealer logs, and identity exploitation dominate initial access across all sectors. IBM X-Force found identity-based attacks account for 30% of all intrusions; DBIR 2025 names credential abuse as still the #1 vector. CrowdStrike notes 79% of attacks are now malware-free, relying entirely on legitimate credentials. 46% of compromised infostealer systems are unmanaged BYOD devices with corporate logins (DBIR 2025).</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>12/14</strong> reports</span>
+        <span class="time-badge time-week">Act This Week</span>
+      </div>
+    </div>
+
+    <!-- CF-02 -->
+    <div class="conv-card">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-02 &nbsp;Ransomware Persists and Evolves — Now Targeting Backups &amp; Recovery</div>
+        <span class="evidence-badge badge-universal">🔴 Universal</span>
+      </div>
+      <div class="conv-card-body">Ransomware present in 44% of all breaches (DBIR 2025, up from 32%). M-Trends 2026 documents "recovery denial" tactics — groups systematically destroying backup infrastructure and virtualization planes before encrypting. Median ransom fell to $115K but active threat groups rose 30% (Secureworks 2024). Financial sector accounts for 8% of ransomware data-leak victims (FS-ISAC 2025).</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>11/14</strong> reports</span>
+        <span class="time-badge time-week">Act This Week</span>
+      </div>
+    </div>
+
+    <!-- CF-03 -->
+    <div class="conv-card">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-03 &nbsp;AI-Enabled Social Engineering at Industrial Scale</div>
+        <span class="evidence-badge badge-universal">🔴 Universal</span>
+      </div>
+      <div class="conv-card-body">Synthetically generated text in malicious emails doubled in two years (DBIR 2025). ENISA reports AI-supported phishing represents &gt;80% of observed social engineering activity globally by early 2025. WEF 2026 identifies cyber-enabled fraud at $1.1T annually — CEOs now rate it as their #1 concern above ransomware for the first time. Voice phishing (vishing) drove 23% of M-Trends 2026 intrusions.</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>11/14</strong> reports</span>
+        <span class="time-badge time-week">Act This Week</span>
+      </div>
+    </div>
+
+    <!-- CF-04 -->
+    <div class="conv-card strong">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-04 &nbsp;Third-Party &amp; Supply Chain Breaches Doubled</div>
+        <span class="evidence-badge badge-strong">🟠 Strong</span>
+      </div>
+      <div class="conv-card-body">Third-party involvement in breaches doubled from 15% to 30% in a single year (DBIR 2025). M-Trends 2026 places third-party compromise as the #3 initial vector at 17%. WEF 2026 flags concentration risk — financial firms rely on a small number of shared ICT providers — as the sector's #2 supply-chain concern. FS-ISAC notes multiple high-profile third-party incidents impacted the financial sector in 2024, with DORA now mandating proactive supplier monitoring.</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>9/14</strong> reports</span>
+        <span class="time-badge time-quarter">Act This Quarter</span>
+      </div>
+    </div>
+
+    <!-- CF-05 -->
+    <div class="conv-card strong">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-05 &nbsp;Vulnerability Exploitation Accelerating — Patches Outpaced by Adversaries</div>
+        <span class="evidence-badge badge-strong">🟠 Strong</span>
+      </div>
+      <div class="conv-card-body">Exploitation of vulnerabilities rose 34% YoY to 20% of initial access vectors (DBIR 2025), nearly tying credential abuse. Edge devices and VPNs grew 8× as exploit targets. M-Trends 2026 finds the mean time to exploit has reached -7 days (exploitation before patch release). Only 54% of known edge-device vulnerabilities were fully remediated within 32 days (DBIR 2025). CrowdStrike finds China-nexus actors drove a 150% increase in espionage operations partly via zero-days.</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>8/14</strong> reports</span>
+        <span class="time-badge time-quarter">Act This Quarter</span>
+      </div>
+    </div>
+
+    <!-- CF-06 -->
+    <div class="conv-card strong">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-06 &nbsp;Attack Timelines Compressing — Defenders Have Minutes, Not Days</div>
+        <span class="evidence-badge badge-strong">🟠 Strong</span>
+      </div>
+      <div class="conv-card-body">CrowdStrike records average eCrime breakout at 48 minutes (fastest: 51 seconds). M-Trends 2026 finds access handoff to secondary threat groups now occurring in a median of 22 seconds. Secureworks 2024 reports median ransomware dwell times around 28 hours (as short as 7 hours). The operational implication: detection must be real-time and response must be automated — manual IR workflows are no longer viable.</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>7/14</strong> reports</span>
+        <span class="time-badge time-quarter">Act This Quarter</span>
+      </div>
+    </div>
+
+    <!-- CF-07 -->
+    <div class="conv-card emerging">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-07 &nbsp;Espionage Motivations Rising in Financial Sector</div>
+        <span class="evidence-badge badge-emerging">🟡 Emerging</span>
+      </div>
+      <div class="conv-card-body">Finance espionage breaches rose from 5% to 12% year-over-year (DBIR 2025). CrowdStrike documents VAULT PANDA, a Chinese state group focused specifically on financial services worldwide. IBM X-Force notes that state-sponsored actors with financial motives — "double-dipping" — now represent ~28% of state-actor incidents. M-Trends 2025 found 8% of threat groups were espionage-motivated, a growing share.</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>5/14</strong> reports</span>
+        <span class="time-badge time-year">Watch / Year</span>
+      </div>
+    </div>
+
+    <!-- CF-08 -->
+    <div class="conv-card emerging">
+      <div class="conv-card-head">
+        <div class="conv-card-title">CF-08 &nbsp;Shadow AI Creating Unmanaged Data Exposure Risk</div>
+        <span class="evidence-badge badge-emerging">🟡 Emerging</span>
+      </div>
+      <div class="conv-card-body">15% of employees routinely access GenAI systems on corporate devices, with 72% using non-corporate emails (outside SSO/DLP controls) (DBIR 2025). IBM Cost of a Data Breach 2025 found shadow AI added an average of $670K to breach costs. WEF 2026 notes financial services lags other sectors in AI security governance, with roughly half having no formal process to assess AI tools before deployment.</div>
+      <div class="conv-card-foot">
+        <span class="report-count">Cited by <strong>5/14</strong> reports</span>
+        <span class="time-badge time-quarter">Act This Quarter</span>
+      </div>
+    </div>
+
+  </div><!-- /convergence-grid -->
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 2: ALL-INDUSTRIES MASTER TABLE
+═══════════════════════════════════════════════════════════ -->
+<section id="master-table">
+  <div class="section-header">
+    <div class="section-icon" style="background:#EAF2FF;">📋</div>
+    <div>
+      <div class="section-title">All Industries — Convergence Master Table</div>
+      <div class="section-sub">Every convergence finding × evidence tier × time-to-action × representative citation</div>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Finding</th>
+          <th>Evidence Tier</th>
+          <th>Reports (#)</th>
+          <th>Time-to-Action</th>
+          <th>Finance Delta</th>
+          <th>Key Citation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-01</td>
+          <td>Credential theft &amp; identity attacks are primary entry vector</td>
+          <td><span class="sev-critical">Universal</span></td>
+          <td>12/14</td>
+          <td><span class="time-badge time-week">This Week</span></td>
+          <td><span class="delta-up">▲ Higher impact (79% malware-free, BYOD exposure)</span></td>
+          <td>DBIR 2025, X-Force 2025, CrowdStrike 2025</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-02</td>
+          <td>Ransomware in 44% of breaches; recovery-denial tactics emerging</td>
+          <td><span class="sev-critical">Universal</span></td>
+          <td>11/14</td>
+          <td><span class="time-badge time-week">This Week</span></td>
+          <td><span class="delta-up">▲ Finance: 8% of ransomware leaks, DoS target #1</span></td>
+          <td>DBIR 2025, M-Trends 2026, Secureworks 2024</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-03</td>
+          <td>AI-enabled social engineering &amp; fraud at industrial scale ($1.1T)</td>
+          <td><span class="sev-critical">Universal</span></td>
+          <td>11/14</td>
+          <td><span class="time-badge time-week">This Week</span></td>
+          <td><span class="delta-up">▲ Finance: GenAI fraud is FS-ISAC's top 2025 threat</span></td>
+          <td>WEF 2026, FS-ISAC 2025, ENISA 2025</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-04</td>
+          <td>Third-party / supply chain breaches doubled (15% → 30%)</td>
+          <td><span class="sev-high">Strong</span></td>
+          <td>9/14</td>
+          <td><span class="time-badge time-quarter">This Quarter</span></td>
+          <td><span class="delta-up">▲ Finance: DORA mandates supplier monitoring from Jan 2025</span></td>
+          <td>DBIR 2025, M-Trends 2026, WEF 2026</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-05</td>
+          <td>Vuln exploitation up 34%; edge devices 8× more targeted; mean TTX = -7 days</td>
+          <td><span class="sev-high">Strong</span></td>
+          <td>8/14</td>
+          <td><span class="time-badge time-quarter">This Quarter</span></td>
+          <td><span class="delta-same">→ Same as cross-industry baseline</span></td>
+          <td>DBIR 2025, M-Trends 2026, CrowdStrike 2025</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-06</td>
+          <td>Attack timelines compressed: 48-min breakout; 22-sec handoff</td>
+          <td><span class="sev-high">Strong</span></td>
+          <td>7/14</td>
+          <td><span class="time-badge time-quarter">This Quarter</span></td>
+          <td><span class="delta-up">▲ Finance: high-value targets face faster attacks</span></td>
+          <td>CrowdStrike 2025, M-Trends 2026, Secureworks 2024</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-07</td>
+          <td>Espionage motivations rising alongside financial motives</td>
+          <td><span class="sev-medium">Emerging</span></td>
+          <td>5/14</td>
+          <td><span class="time-badge time-year">This Year</span></td>
+          <td><span class="delta-up">▲ Finance espionage: 5% → 12% (DBIR 2025); VAULT PANDA</span></td>
+          <td>DBIR 2025, CrowdStrike 2025, M-Trends 2025</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700; white-space:nowrap;">CF-08</td>
+          <td>Shadow AI driving $670K+ per-breach cost premium; data exfiltration risk</td>
+          <td><span class="sev-medium">Emerging</span></td>
+          <td>5/14</td>
+          <td><span class="time-badge time-quarter">This Quarter</span></td>
+          <td><span class="delta-up">▲ Finance AI governance lags — WEF 2026 flags gap</span></td>
+          <td>IBM Cost 2025, DBIR 2025, WEF 2026</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 3: FINANCE INDUSTRY SPOTLIGHT
+═══════════════════════════════════════════════════════════ -->
+<section id="finance">
+  <div class="section-header">
+    <div class="section-icon" style="background:#1A3A5C; color:white;">🏦</div>
+    <div>
+      <div class="section-title">Finance &amp; Insurance Industry Spotlight (NAICS 52)</div>
+      <div class="section-sub">Where Finance diverges from cross-industry baseline — per-sector data and delta analysis</div>
+    </div>
+  </div>
+
+  <div class="industry-banner">
+    <h2>Finance &amp; Insurance: Most Targeted, Highest Cost, Fastest Attackers</h2>
+    <p>The Finance &amp; Insurance sector (NAICS 52) faces a uniquely hostile threat environment. It is the #1 target for Denial-of-Service attacks, the #2 most targeted sector overall by Mandiant 2026 frontline investigations, and carries the second-highest average breach cost ($5.56M) of any industry. Sophisticated financially and espionage-motivated adversaries devote disproportionate effort to this sector precisely because the returns — data, capital, market intelligence — are uniquely high. Simultaneously, DORA (effective Jan 17, 2025) has restructured the regulatory compliance baseline for all EU-connected financial entities.</p>
+    <div class="stats-row">
+      <div class="stat-pill">
+        <div class="num">3,336</div>
+        <div class="lbl">Finance incidents (DBIR 2025)</div>
+      </div>
+      <div class="stat-pill">
+        <div class="num">927</div>
+        <div class="lbl">Confirmed breaches</div>
+      </div>
+      <div class="stat-pill">
+        <div class="num">$5.56M</div>
+        <div class="lbl">Avg breach cost (IBM 2025)</div>
+      </div>
+      <div class="stat-pill">
+        <div class="num">90%</div>
+        <div class="lbl">Financial motive (DBIR)</div>
+      </div>
+      <div class="stat-pill">
+        <div class="num">12%</div>
+        <div class="lbl">Espionage motive (▲ from 5%)</div>
+      </div>
+      <div class="stat-pill">
+        <div class="num">35%</div>
+        <div class="lbl">Of all DDoS attacks hit Finance</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delta Table -->
+  <div class="section-header" style="margin-top:8px;">
+    <div class="section-title" style="font-size:15px;">Finance Delta: Divergence from Cross-Industry Baseline</div>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Threat Area</th>
+          <th>Cross-Industry Baseline</th>
+          <th>Finance Sector</th>
+          <th>Delta</th>
+          <th>Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Denial of Service (DDoS)</td>
+          <td>Broad targeting across sectors</td>
+          <td>Finance is #1 target (35% of all DoS)</td>
+          <td><span class="delta-up">▲ Over-indexed</span></td>
+          <td>DBIR 2025</td>
+        </tr>
+        <tr>
+          <td>Average breach cost</td>
+          <td>$4.44M global average</td>
+          <td>$5.56M (+25%)</td>
+          <td><span class="delta-up">▲ Over-indexed</span></td>
+          <td>IBM Cost 2025</td>
+        </tr>
+        <tr>
+          <td>Espionage motivation</td>
+          <td>17% of all breaches (up 163%)</td>
+          <td>12% (sector-specific, up from 5%)</td>
+          <td><span class="delta-up">▲ Rising rapidly</span></td>
+          <td>DBIR 2025</td>
+        </tr>
+        <tr>
+          <td>System Intrusion pattern</td>
+          <td>Most common pattern overall</td>
+          <td>53% of finance breaches (vs 36% prior year)</td>
+          <td><span class="delta-up">▲ Higher complexity attacks</span></td>
+          <td>DBIR 2025</td>
+        </tr>
+        <tr>
+          <td>GenAI-enabled fraud</td>
+          <td>Cross-sector concern</td>
+          <td>#1 threat named by FS-ISAC (finance-only publication)</td>
+          <td><span class="delta-up">▲ Finance-specific amplifier</span></td>
+          <td>FS-ISAC 2025, WEF 2026</td>
+        </tr>
+        <tr>
+          <td>Regulatory compliance burden</td>
+          <td>Varies by sector</td>
+          <td>DORA, NIS2, GDPR, FFIEC, PCI-DSS v4.0 simultaneously active</td>
+          <td><span class="delta-up">▲ Highest regulatory density</span></td>
+          <td>DORA (Jan 17, 2025)</td>
+        </tr>
+        <tr>
+          <td>Supply chain concentration risk</td>
+          <td>54% cite supply chain as top barrier (WEF 2025)</td>
+          <td>Finance: DORA mandates formal 3P monitoring; concentration risk is #2 concern</td>
+          <td><span class="delta-up">▲ Regulatory enforcement added</span></td>
+          <td>WEF 2026, FS-ISAC 2025</td>
+        </tr>
+        <tr>
+          <td>Phishing resilience</td>
+          <td>Variable by sector</td>
+          <td>Highest phishing reporting rate (32.35%) &amp; resilience ratio (8.23)</td>
+          <td><span class="delta-down">▼ Relative strength</span></td>
+          <td>Proofpoint 2024</td>
+        </tr>
+        <tr>
+          <td>AI security governance</td>
+          <td>37% have AI security processes (WEF 2025)</td>
+          <td>Finance lags — approx. 50% using AI for security vs. higher rates in energy/manufacturing</td>
+          <td><span class="delta-up">▲ Gap vs. peers</span></td>
+          <td>WEF 2026</td>
+        </tr>
+        <tr>
+          <td>Ransomware refusal</td>
+          <td>64% of victims refuse to pay</td>
+          <td>Finance 8% of ransomware data leaks (#4 sector) — suggesting relative resistance</td>
+          <td><span class="delta-down">▼ Relatively resilient</span></td>
+          <td>DBIR 2025, FS-ISAC 2025</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 4: TOP 3 IMMEDIATE ACTIONS — FINANCE
+═══════════════════════════════════════════════════════════ -->
+<section id="finance-actions">
+  <div class="section-header">
+    <div class="section-icon" style="background:#FDEDEC;">⚡</div>
+    <div>
+      <div class="section-title">Finance: Top Immediate Actions by Time Horizon</div>
+      <div class="section-sub">Priority actions derived from convergence findings and Finance-specific delta analysis</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <!-- THIS WEEK -->
+    <div class="top3-box">
+      <h3>⚡ This Week — Critical</h3>
+
+      <div class="action-item">
+        <div class="action-num">1</div>
+        <div class="action-text">
+          <div class="action-title">Audit infostealer exposure and session hijacking risk for all banking portals and trading platforms</div>
+          <div class="action-desc">46% of infostealer-compromised systems are unmanaged BYOD devices hosting corporate credentials. Pull infostealer telemetry from your threat-intel feeds; check for your domains in credential-dump marketplaces. 40% of ransomware victims had corporate email addresses in infostealer logs before the attack. Correlate against remote-access systems (Citrix, VPN, trading terminals).</div>
+          <div class="action-tags">
+            <span class="tag tag-ops">SOC Priority</span>
+            <span class="tag tag-week">This Week</span>
+            <span class="tag tag-reg">DORA Art. 9 (ICT Security)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-num">2</div>
+        <div class="action-text">
+          <div class="action-title">Validate backup integrity and verify backup infrastructure is isolated from production identity systems</div>
+          <div class="action-desc">M-Trends 2026 documents systematic "recovery denial" — ransomware groups now deliberately target backup servers, Veeam/Commvault agents, and virtualization management planes before encrypting production. Verify your backup systems use separate credentials, are air-gapped or immutable, and that recovery time objectives are tested. Finance's high DDoS exposure also creates recovery pressure under simultaneous attack.</div>
+          <div class="action-tags">
+            <span class="tag tag-ops">Ransomware Defense</span>
+            <span class="tag tag-week">This Week</span>
+            <span class="tag tag-reg">DORA Art. 12 (Backup &amp; Recovery)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-num">3</div>
+        <div class="action-text">
+          <div class="action-title">Deploy GenAI fraud detection controls and update social engineering training for customer-facing staff</div>
+          <div class="action-desc">WEF 2026 estimates $1.1T in annual losses from cyber-enabled fraud; FS-ISAC 2025 identifies GenAI fraud as the top finance sector threat. Phishing-resistant MFA blocks &gt;99% of identity attacks (MDDR 2025). Implement deepfake-voice detection for high-value wire transfers, review callback verification procedures, and deploy BEC detection on email gateways. Finance sector lost $6.3B to BEC alone in 2024 (IC3/DBIR 2025).</div>
+          <div class="action-tags">
+            <span class="tag tag-ops">Fraud Defense</span>
+            <span class="tag tag-week">This Week</span>
+            <span class="tag tag-reg">NIS2 Art. 21 (Security Measures)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- THIS QUARTER -->
+    <div class="top3-box" style="border-left-color: var(--orange);">
+      <h3>📅 This Quarter — High Priority</h3>
+
+      <div class="action-item">
+        <div class="action-num" style="background:var(--orange);">1</div>
+        <div class="action-text">
+          <div class="action-title">Complete DORA ICT risk inventory and third-party register audit</div>
+          <div class="action-desc">DORA entered force January 17, 2025. All EU-exposed financial entities must maintain a comprehensive ICT third-party register, conduct due diligence on critical providers, and have contractual obligations in place. Non-compliance risks fines of up to 10% of annual turnover. Cross-reference against DBIR 2025's finding that third-party breaches doubled to 30% — your third-party register is also your ransomware risk register.</div>
+          <div class="action-tags">
+            <span class="tag tag-reg">DORA Art. 28–30 (3rd Party)</span>
+            <span class="tag tag-quarter">This Quarter</span>
+            <span class="tag tag-reg">NIS2 Art. 21</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-num" style="background:var(--orange);">2</div>
+        <div class="action-text">
+          <div class="action-title">Accelerate patch cadence for edge devices, VPNs, and customer-facing web applications</div>
+          <div class="action-desc">VPN/edge device exploits grew 8× as an entry vector (DBIR 2025); M-Trends 2026 finds mean time to exploit is now -7 days (attackers exploit before patches are published). Finance's large customer-facing footprint (online banking, API gateways, trading platforms) is especially exposed. Review Citrix NetScaler, Ivanti, Palo Alto PAN-OS, and F5 BIG-IP patch status. 54% of known critical CVEs remained unremediated after 32 days.</div>
+          <div class="action-tags">
+            <span class="tag tag-ops">Vuln Management</span>
+            <span class="tag tag-quarter">This Quarter</span>
+            <span class="tag tag-reg">FFIEC CAT</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-item">
+        <div class="action-num" style="background:var(--orange);">3</div>
+        <div class="action-text">
+          <div class="action-title">Implement automated detection and response to compress Mean Time to Respond below 48 minutes</div>
+          <div class="action-desc">CrowdStrike 2025 documents average eCrime breakout at 48 minutes; M-Trends 2026 finds handoffs occur in 22 seconds. Manual SOC workflows cannot respond in time. Deploy EDR with automated containment on workstations and servers; review SOAR playbooks for credential abuse and lateral movement scenarios. Activate DDoS mitigation auto-scaling given Finance's #1 DoS target status — review scrubbing capacity and failover for critical payment systems.</div>
+          <div class="action-tags">
+            <span class="tag tag-ops">SOAR / XDR</span>
+            <span class="tag tag-quarter">This Quarter</span>
+            <span class="tag tag-reg">DORA Art. 17 (Incident Mgmt)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- THIS YEAR -->
+  <div class="top3-box" style="border-left-color: var(--blue); margin-top:8px;">
+    <h3>📆 This Year — Strategic</h3>
+    <div style="display:grid; grid-template-columns: 1fr 1fr 1fr; gap:20px;">
+
+      <div class="action-item" style="flex-direction:column;">
+        <div style="display:flex; gap:12px; margin-bottom:8px;">
+          <div class="action-num" style="background:var(--blue);">1</div>
+          <div class="action-title">Build formal AI security governance program</div>
+        </div>
+        <div class="action-desc">WEF 2026 shows finance lags other sectors in AI security governance. Establish a shadow-AI policy, deploy DLP for GenAI tool access, and create an AI intake risk review process before deployment. Shadow AI added $670K per breach (IBM Cost 2025). Align with DORA ICT risk management requirements for AI-driven tools.</div>
+        <div class="action-tags" style="margin-top:8px;">
+          <span class="tag tag-reg">DORA / WEF</span>
+          <span class="tag" style="background:#EAF2FF;color:var(--blue);">This Year</span>
+        </div>
+      </div>
+
+      <div class="action-item" style="flex-direction:column;">
+        <div style="display:flex; gap:12px; margin-bottom:8px;">
+          <div class="action-num" style="background:var(--blue);">2</div>
+          <div class="action-title">Harden against nation-state espionage (VAULT PANDA / China-nexus)</div>
+        </div>
+        <div class="action-desc">Finance espionage motive jumped from 5% to 12% in one year (DBIR 2025). CrowdStrike documents VAULT PANDA targeting financial services globally. Implement network segmentation for M&amp;A data, trading algorithms, and regulatory filing systems. Consider threat-hunting exercises targeting state-actor TTPs — exploitation of VPN vulnerabilities is the primary espionage vector (used 70% of the time, DBIR 2025).</div>
+        <div class="action-tags" style="margin-top:8px;">
+          <span class="tag tag-ops">Threat Hunting</span>
+          <span class="tag" style="background:#EAF2FF;color:var(--blue);">This Year</span>
+        </div>
+      </div>
+
+      <div class="action-item" style="flex-direction:column;">
+        <div style="display:flex; gap:12px; margin-bottom:8px;">
+          <div class="action-num" style="background:var(--blue);">3</div>
+          <div class="action-title">Conduct DORA-mandated Threat-Led Penetration Test (TLPT)</div>
+        </div>
+        <div class="action-desc">DORA Art. 26 requires significant financial entities to conduct TLPT (TIBER-EU equivalent) at least every 3 years. Given the speed of attack compression documented across all reports, annual red team exercises targeting supply chain, backup, and identity infrastructure are increasingly the standard for major financial institutions. Coordinate with your national competent authority on TLPT scope.</div>
+        <div class="action-tags" style="margin-top:8px;">
+          <span class="tag tag-reg">DORA Art. 26 (TLPT)</span>
+          <span class="tag" style="background:#EAF2FF;color:var(--blue);">This Year</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 5: OPERATIONAL THREAT INTEL LENS
+═══════════════════════════════════════════════════════════ -->
+<section id="ops-lens">
+  <div class="section-header">
+    <div class="section-icon" style="background:#1A3A5C; color:var(--finance-accent);">🔬</div>
+    <div>
+      <div class="section-title">Operational Threat Intelligence Lens — Finance</div>
+      <div class="section-sub">For SOC leads, threat hunters, vulnerability managers, and IR teams</div>
+    </div>
+  </div>
+
+  <div class="lens-panel">
+
+    <div class="two-col">
+      <div>
+        <div class="lens-section">
+          <h4><span>⚔️</span> Top Threat Actor Profiles — Finance-Targeting</h4>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text"><strong>VAULT PANDA (China-nexus):</strong> State-sponsored espionage group targeting financial services worldwide. Leverages zero-day exploits in VPN and edge devices. Uses legitimate cloud services for C2. Dwell time: weeks to months before detection.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text"><strong>Scattered Spider / ShinyHunters:</strong> Voice phishing specialists; responsible for 23% of M-Trends 2026 intrusions. Impersonate IT helpdesk, use SIM swapping and MFA bombing. Finance customers and employees are primary targets.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text"><strong>RansomHub &amp; LockBit successors:</strong> Post-LockBit-takedown fragmentation produced 31 new ransomware groups in 12 months (Secureworks 2024). RansomHub emerged within a week of LockBit disruption and became #3 most active group. Finance is #4 targeted sector for data-leak ransomware.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text"><strong>eCrime access brokers:</strong> 54% of ransomware victims' domains appear in infostealer credential dumps (DBIR 2025). Access brokers sell finance-sector credentials on dark-web marketplaces; median time GitHub leaked secrets remain unpatched = 94 days.</div>
+          </div>
+        </div>
+
+        <div class="lens-section">
+          <h4><span>🎯</span> Top Attack Patterns in Finance (DBIR 2025)</h4>
+          <div class="ttp-box">
+            <div class="ttp-row">
+              <span class="ttp-id">53%</span>
+              <span class="ttp-name">System Intrusion (ransomware, complex malware chains)</span>
+            </div>
+            <div class="ttp-row">
+              <span class="ttp-id">17%</span>
+              <span class="ttp-name">Social Engineering (phishing, pretexting, MFA bombing)</span>
+            </div>
+            <div class="ttp-row">
+              <span class="ttp-id">12%</span>
+              <span class="ttp-name">Basic Web Application Attacks (stolen creds, brute force)</span>
+            </div>
+            <div class="ttp-row">
+              <span class="ttp-id">12%</span>
+              <span class="ttp-name">Miscellaneous Errors (misdelivery, misconfiguration)</span>
+            </div>
+            <div class="ttp-row">
+              <span class="ttp-id">6%</span>
+              <span class="ttp-name">Privilege Misuse (insider, partner actor)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="lens-section">
+          <h4><span>🗺️</span> ATT&amp;CK Technique Mapping — High Priority for Finance</h4>
+          <div class="ttp-box">
+            <div class="ttp-row"><span class="ttp-id">T1078</span><span class="ttp-name">Valid Accounts — primary initial access (#1)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1190</span><span class="ttp-name">Exploit Public-Facing Application (VPN/edge)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1566</span><span class="ttp-name">Phishing / Spearphishing with AI-gen lures</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1621</span><span class="ttp-name">MFA Request Generation (prompt bombing)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1557</span><span class="ttp-name">Adversary-in-the-Middle (AiTM/EvilProxy)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1486</span><span class="ttp-name">Data Encrypted for Impact (ransomware)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1490</span><span class="ttp-name">Inhibit System Recovery (backup destruction)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1657</span><span class="ttp-name">Financial Theft (BEC, wire fraud, $6.3B in 2024)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1498</span><span class="ttp-name">Network Denial of Service (Finance #1 DoS target)</span></div>
+            <div class="ttp-row"><span class="ttp-id">T1199</span><span class="ttp-name">Trusted Relationship (supply chain / third party)</span></div>
+          </div>
+        </div>
+
+        <div class="lens-section">
+          <h4><span>🔭</span> Detection Priorities — This Month</h4>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text">Alert on impossible travel / concurrent session anomalies for privileged accounts (banking portals, trading terminals, admin consoles)</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text">Monitor SIEM for MFA push floods (&gt;3 prompts in 10 min) and out-of-hours authentication attempts from new geolocations</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text">Ingest threat-intel feeds and cross-reference against employee devices in infostealer logs — prioritize IT admins and treasury staff</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text">Hunt for vssadmin / bcdedit / wbadmin commands (backup destruction precursors) and lateral movement to backup servers</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet"></div>
+            <div class="lens-item-text">Validate DDoS scrubbing capacity against DBIR 2025's finding that median DDoS size has grown &gt;200% since 2018</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout red">
+      <strong>Velocity alert:</strong> With M-Trends 2026 documenting 22-second handoff times and CrowdStrike recording 51-second breakout in extreme cases, any SOC detection rule with a detection latency &gt;5 minutes is operationally insufficient for preventing lateral movement in finance-sector environments. Review and compress your alert triage SLAs.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 6: BOARD / EXECUTIVE LENS
+═══════════════════════════════════════════════════════════ -->
+<section id="board-lens">
+  <div class="section-header">
+    <div class="section-icon" style="background:#1A2C1A; color:#82E0AA;">📊</div>
+    <div>
+      <div class="section-title">Board &amp; Executive Lens — Finance</div>
+      <div class="section-sub">For audit committee, CRO, CFO, CEO — financial impact framing, no jargon</div>
+    </div>
+  </div>
+
+  <div class="lens-panel">
+    <div class="two-col">
+      <div>
+        <div class="financial-impact">
+          <h4>💰 Financial Risk Quantification</h4>
+          <div class="impact-row">
+            <span class="lbl">Average breach cost — Finance sector</span>
+            <span class="val">$5.56M per event</span>
+          </div>
+          <div class="impact-row">
+            <span class="lbl">Premium above global average ($4.44M)</span>
+            <span class="val">+$1.12M (+25%)</span>
+          </div>
+          <div class="impact-row">
+            <span class="lbl">Shadow AI premium per breach</span>
+            <span class="val">+$670K</span>
+          </div>
+          <div class="impact-row">
+            <span class="lbl">Annual global fraud losses (WEF 2026)</span>
+            <span class="val">$1.1 Trillion</span>
+          </div>
+          <div class="impact-row">
+            <span class="lbl">BEC losses globally in 2024 (FBI IC3)</span>
+            <span class="val">$6.3 Billion</span>
+          </div>
+          <div class="impact-row">
+            <span class="lbl">Median ransom demand (2025)</span>
+            <span class="val">$115,000</span>
+          </div>
+          <div class="impact-row">
+            <span class="lbl">DORA non-compliance fine ceiling</span>
+            <span class="val">10% annual turnover</span>
+          </div>
+          <div class="impact-row">
+            <span class="lbl">Median wire transferred in BEC</span>
+            <span class="val">~$50,000 per incident</span>
+          </div>
+        </div>
+
+        <div class="callout blue" style="margin-top:16px;">
+          <strong>Board framing:</strong> The convergence of evidence across 14 independent reports in 2025–2026 establishes that cyber risk is no longer a tail risk for financial institutions — it is a core operational risk. The question has shifted from "will we be attacked?" to "how fast will we detect, contain, and recover when we are?"
+        </div>
+      </div>
+
+      <div>
+        <div class="lens-section">
+          <h4><span>📉</span> Top Board-Level Risk Narratives</h4>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text"><strong>Supply chain is the new perimeter.</strong> Third-party breaches doubled to 30% of all incidents in a single year. The board should ask: do we know which of our critical ICT providers would take us offline if compromised? DORA now legally requires you to answer this.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text"><strong>GenAI fraud is not a future risk — it is here.</strong> CEOs in WEF's 2026 survey rate cyber-enabled fraud as their #1 security concern, above ransomware for the first time. FS-ISAC reports surging GenAI-enabled scams against financial institutions and their customers.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text"><strong>Espionage targeting financial institutions is rising.</strong> The espionage motive in finance-sector breaches doubled in one year (DBIR 2025). Nation-state actors are targeting M&amp;A deal rooms, trading algorithms, and regulatory filings — not just money.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text"><strong>DORA compliance is a financial risk issue, not just a legal one.</strong> Fines up to 10% of annual turnover for non-compliance. Beyond fines, DORA non-compliance signals operational fragility to regulators, counterparties, and rating agencies.</div>
+          </div>
+        </div>
+
+        <div class="lens-section">
+          <h4><span>✅</span> Questions the Board Should Ask Management</h4>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text">Have we tested recovery from a ransomware attack that destroyed our backup infrastructure? What is our current RTO if backups are unavailable?</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text">How many of our critical ICT providers are on our DORA third-party register? Have we received their incident notification contact details?</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text">What controls do we have against AI-generated deepfake voices used to authorize wire transfers above policy thresholds?</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#82E0AA;"></div>
+            <div class="lens-item-text">Has our CISO reviewed our shadow AI exposure? Are employees submitting customer PII to external GenAI tools?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION 7: EU REGULATORY / COMPLIANCE LENS
+═══════════════════════════════════════════════════════════ -->
+<section id="reg-lens">
+  <div class="section-header">
+    <div class="section-icon" style="background:#2C1A3A; color:#C39BD3;">⚖️</div>
+    <div>
+      <div class="section-title">EU Regulatory &amp; Compliance Lens — Finance</div>
+      <div class="section-sub">For DPO, CISO with EU operations, legal/risk — DORA, NIS2, GDPR, FFIEC, SEC mapped to convergence findings</div>
+    </div>
+  </div>
+
+  <div class="lens-panel">
+
+    <div class="callout">
+      <strong>DORA Status:</strong> The Digital Operational Resilience Act entered full application on <strong>January 17, 2025</strong>. All financial entities within EU scope — banks, investment firms, insurers, payment institutions, crypto asset service providers — must now comply or face fines up to 10% of annual global turnover or €10M, whichever is higher. Individual senior managers face fines up to €1M.
+    </div>
+
+    <div class="table-wrap" style="margin-top:16px; margin-bottom:24px;">
+      <table>
+        <thead class="reg-row-head">
+          <tr>
+            <th>Convergence Finding</th>
+            <th>DORA Mapping</th>
+            <th>NIS2 Mapping</th>
+            <th>GDPR Mapping</th>
+            <th>US Overlay (SEC/FFIEC)</th>
+            <th>Gap Assessment</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>CF-01:</strong> Credential theft / identity attacks</td>
+            <td><span class="reg-chip dora">Art. 9</span> ICT Security &amp; Access Control</td>
+            <td><span class="reg-chip nis2">Art. 21</span> MFA &amp; Access Management</td>
+            <td><span class="reg-chip gdpr">Art. 32</span> Pseudonymization, encryption</td>
+            <td><span class="reg-chip sec">SEC Rule</span> Identify material breach; <span class="reg-chip ffiec">FFIEC</span> Cyber maturity</td>
+            <td>Check: Is phishing-resistant MFA deployed on all internet-facing systems?</td>
+          </tr>
+          <tr>
+            <td><strong>CF-02:</strong> Ransomware &amp; recovery denial</td>
+            <td><span class="reg-chip dora">Art. 12</span> Backup, Recovery &amp; Restoration</td>
+            <td><span class="reg-chip nis2">Art. 21</span> Business continuity, BCM</td>
+            <td><span class="reg-chip gdpr">Art. 32</span> Ability to restore availability</td>
+            <td><span class="reg-chip ffiec">FFIEC</span> BCP, <span class="reg-chip sec">SEC</span> Disclosure if material</td>
+            <td>Check: Are immutable/air-gapped backups tested for isolated recovery?</td>
+          </tr>
+          <tr>
+            <td><strong>CF-03:</strong> AI-enabled fraud &amp; social engineering</td>
+            <td><span class="reg-chip dora">Art. 13</span> Security Awareness &amp; Training</td>
+            <td><span class="reg-chip nis2">Art. 21(2g)</span> Training &amp; awareness</td>
+            <td><span class="reg-chip gdpr">Art. 32</span> Ensure ongoing confidentiality</td>
+            <td><span class="reg-chip ffiec">FFIEC</span> Employee training requirements</td>
+            <td>Check: Does training include AI-generated deepfake voice/video scenarios?</td>
+          </tr>
+          <tr>
+            <td><strong>CF-04:</strong> Third-party / supply chain breaches</td>
+            <td><span class="reg-chip dora">Art. 28–30</span> ICT Third-Party Risk Mgmt</td>
+            <td><span class="reg-chip nis2">Art. 21(2d)</span> Supply chain security</td>
+            <td><span class="reg-chip gdpr">Art. 28</span> Data Processing Agreements</td>
+            <td><span class="reg-chip ffiec">FFIEC</span> Vendor management</td>
+            <td>Check: Is your DORA Critical ICT Provider register complete and current?</td>
+          </tr>
+          <tr>
+            <td><strong>CF-05:</strong> Vulnerability exploitation acceleration</td>
+            <td><span class="reg-chip dora">Art. 10</span> Detection &amp; Monitoring; Art. 9</td>
+            <td><span class="reg-chip nis2">Art. 21</span> Vulnerability handling &amp; disclosure</td>
+            <td><span class="reg-chip gdpr">Art. 25</span> Data protection by design</td>
+            <td><span class="reg-chip ffiec">FFIEC</span> Vulnerability assessment</td>
+            <td>Check: Is vuln SLA under 30 days for critical CVEs on internet-facing assets?</td>
+          </tr>
+          <tr>
+            <td><strong>CF-06:</strong> Attack speed — 48 min breakout</td>
+            <td><span class="reg-chip dora">Art. 17</span> ICT Incident Management; Art. 19 Major incident reporting: 4h initial, 72h assessment</td>
+            <td><span class="reg-chip nis2">Art. 23</span> 24h early warning, 72h full notification</td>
+            <td><span class="reg-chip gdpr">Art. 33</span> 72h breach notification to DPA</td>
+            <td><span class="reg-chip sec">SEC</span> 4 business days for material breach</td>
+            <td>Check: Can your SOC identify, triage, and escalate a breach within 4 hours?</td>
+          </tr>
+          <tr>
+            <td><strong>CF-07:</strong> Espionage from nation-state actors</td>
+            <td><span class="reg-chip dora">Art. 26</span> TLPT (Threat-Led Penetration Testing)</td>
+            <td><span class="reg-chip nis2">Art. 21</span> Network monitoring</td>
+            <td>Indirect (data confidentiality)</td>
+            <td><span class="reg-chip sec">SEC</span> Disclosure if state-sponsored exfil is material</td>
+            <td>Check: Is TLPT scheduled? Are M&amp;A and deal-room data stores segmented?</td>
+          </tr>
+          <tr>
+            <td><strong>CF-08:</strong> Shadow AI / data leakage via GenAI</td>
+            <td><span class="reg-chip dora">Art. 9</span> ICT Security Policies; risk management</td>
+            <td><span class="reg-chip nis2">Art. 21</span> Policies on use of cryptography and AI</td>
+            <td><span class="reg-chip gdpr">Art. 5(1f)</span> Integrity &amp; confidentiality; Art. 35 DPIA for high-risk AI processing</td>
+            <td><span class="reg-chip ffiec">FFIEC</span> Emerging tech risk</td>
+            <td>Check: Is there a policy prohibiting upload of customer data to external AI tools?</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <div class="lens-section">
+          <h4><span>🇪🇺</span> DORA Immediate Compliance Priorities</h4>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#C39BD3;"></div>
+            <div class="lens-item-text"><strong>ICT Incident Log (Art. 19):</strong> DORA requires classification of major ICT incidents and reporting to competent authority within 4 hours (initial), 72 hours (assessment), and 30 days (final report). Audit your incident classification taxonomy against DORA's "major incident" criteria now.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#C39BD3;"></div>
+            <div class="lens-item-text"><strong>Critical ICT Third-Party Provider (CTPP) Register:</strong> DORA Art. 28 mandates a complete register with due diligence documentation. The EC/ESAs are conducting supervisory reviews of CTPPs — your register will be inspected.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#C39BD3;"></div>
+            <div class="lens-item-text"><strong>Digital Operational Resilience Testing (Art. 25–26):</strong> Basic testing annually; TLPT every 3 years for significant entities. Given M-Trends 2026 finding that recovery denial is now a primary ransomware tactic, your TLPT scope must include backup infrastructure and identity systems.</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="lens-section">
+          <h4><span>🇺🇸</span> US Regulatory Overlay (for US/Global Finance)</h4>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#E59866;"></div>
+            <div class="lens-item-text"><strong>SEC Cyber Disclosure Rule:</strong> Material cybersecurity incidents must be disclosed within 4 business days of materiality determination. Given attack speeds documented (48-min breakout), define and pre-approve your materiality threshold and disclosure workflow before an incident occurs.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#E59866;"></div>
+            <div class="lens-item-text"><strong>FFIEC Cybersecurity Assessment Tool:</strong> Cross-reference your FFIEC maturity self-assessment against convergence findings. CF-01 (identity), CF-04 (third party), and CF-02 (ransomware recovery) map directly to FFIEC's Threat Intelligence, External Dependency, and Cyber Incident Management domains.</div>
+          </div>
+          <div class="lens-item">
+            <div class="lens-bullet" style="background:#E59866;"></div>
+            <div class="lens-item-text"><strong>PCI-DSS v4.0:</strong> Full compliance required as of March 2025. Key new requirements — phishing-resistant MFA for all CDE access (CF-01 direct mapping), targeted risk analysis for custom controls, and increased vulnerability scanning frequency — align with top convergence priorities.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main><!-- /main -->
+
+<!-- ═══════════════════════════════════════════════════════════
+     METHODOLOGY FOOTER
+═══════════════════════════════════════════════════════════ -->
+<footer class="methodology" id="methodology">
+  <div class="meth-inner">
+    <div class="meth-title">Methodology — Reports Consulted</div>
+    <div class="meth-grid">
+
+      <div class="meth-section">
+        <h4>✅ Reports Consulted (Web-Retrieved &amp; Synthesized)</h4>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">Verizon Data Breach Investigations Report (DBIR) 2025 — Finance Snapshot (full PDF retrieved)</div>
+            <div class="meth-report-meta">Publisher: Verizon | Data: Nov 2023–Oct 2024 | <a href="https://www.verizon.com/business/resources/infographics/2025-dbir-finance-snapshot.pdf" target="_blank">Finance Snapshot PDF</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">IBM Cost of a Data Breach Report 2025</div>
+            <div class="meth-report-meta">Publisher: IBM Security / Ponemon Institute | Data: 2024–2025 | <a href="https://www.ibm.com/reports/data-breach" target="_blank">ibm.com/reports/data-breach</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">IBM X-Force Threat Intelligence Index 2025</div>
+            <div class="meth-report-meta">Publisher: IBM X-Force | Data: 2024 | <a href="https://www.ibm.com/thought-leadership/institute-business-value/report/2025-threat-intelligence-index" target="_blank">ibm.com</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">CrowdStrike Global Threat Report 2025</div>
+            <div class="meth-report-meta">Publisher: CrowdStrike | Data: 2024 | <a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-2025-global-threat-report-findings/" target="_blank">crowdstrike.com</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">Microsoft Digital Defense Report (MDDR) 2025</div>
+            <div class="meth-report-meta">Publisher: Microsoft | Data: 2024–2025 | <a href="https://www.microsoft.com/en-us/security/security-insider/threat-landscape/microsoft-digital-defense-report-2025" target="_blank">microsoft.com</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">Mandiant M-Trends 2025</div>
+            <div class="meth-report-meta">Publisher: Google Cloud / Mandiant | Data: 2024 | <a href="https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2025" target="_blank">cloud.google.com</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">Mandiant M-Trends 2026</div>
+            <div class="meth-report-meta">Publisher: Google Cloud / Mandiant | Data: 2025 | <a href="https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026" target="_blank">cloud.google.com/m-trends-2026</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="meth-section">
+        <h4>✅ Reports Consulted (continued)</h4>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">ENISA Threat Landscape 2025 (with Finance Sector supplement)</div>
+            <div class="meth-report-meta">Publisher: European Union Agency for Cybersecurity | Data: 2024–2025 | <a href="https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025" target="_blank">enisa.europa.eu</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">WEF Global Cybersecurity Outlook 2025</div>
+            <div class="meth-report-meta">Publisher: World Economic Forum | Data: 2024 | <a href="https://www.weforum.org/publications/global-cybersecurity-outlook-2025/" target="_blank">weforum.org</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">WEF Global Cybersecurity Outlook 2026</div>
+            <div class="meth-report-meta">Publisher: World Economic Forum | Data: 2025 | <a href="https://www.weforum.org/publications/global-cybersecurity-outlook-2026/" target="_blank">weforum.org/gco-2026</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">CISA Year in Review 2024</div>
+            <div class="meth-report-meta">Publisher: CISA (US DHS) | Data: 2024 | <a href="https://www.cisa.gov/about/2024YIR" target="_blank">cisa.gov/2024YIR</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">FS-ISAC Navigating Cyber 2025 (Finance-sector specific)</div>
+            <div class="meth-report-meta">Publisher: Financial Services Information Sharing and Analysis Center | Data: Jan 2024–Jan 2025 | <a href="https://www.fsisac.com/navigatingcyber2025" target="_blank">fsisac.com</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">Secureworks State of the Threat Report 2024</div>
+            <div class="meth-report-meta">Publisher: Secureworks | Data: 2024 | <a href="https://www.secureworks.com/blog/2024-state-of-the-threat-report-reveals-a-resilient-and-evolving-threat-landscape" target="_blank">secureworks.com</a></div>
+          </div>
+        </div>
+
+        <div class="meth-report">
+          <div class="meth-dot"></div>
+          <div class="meth-report-info">
+            <div class="meth-report-name">Proofpoint State of the Phish 2024</div>
+            <div class="meth-report-meta">Publisher: Proofpoint | Data: 2023–2024 | <a href="https://www.proofpoint.com/us/blog/security-awareness-training/2024-state-of-phish-report" target="_blank">proofpoint.com</a></div>
+          </div>
+        </div>
+
+        <div style="margin-top:20px;">
+          <h4>❌ Reports Not Consulted (Gated / Unavailable)</h4>
+          <div class="meth-report">
+            <div class="meth-dot na"></div>
+            <div class="meth-report-info">
+              <div class="meth-report-name">Proofpoint State of the Phish 2025 / 2026 — Not yet publicly available as of report generation date</div>
+            </div>
+          </div>
+          <div class="meth-report">
+            <div class="meth-dot na"></div>
+            <div class="meth-report-info">
+              <div class="meth-report-name">IBM X-Force Threat Intelligence Index 2026 — Available but synthesis based on 2025 edition for primary data</div>
+            </div>
+          </div>
+          <div class="meth-report">
+            <div class="meth-dot na"></div>
+            <div class="meth-report-info">
+              <div class="meth-report-name">Verizon DBIR 2026 — Landing page confirmed available; full data edition pending at time of brief generation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /meth-grid -->
+
+    <div style="margin-top:24px; padding-top:20px; border-top:1px solid #333; font-size:11px; color:#5A5A7A; line-height:1.8;">
+      <strong style="color:#8080A0;">Convergence methodology:</strong> Findings are clustered across reports and labelled Universal (≥75% of consulted reports), Strong Consensus (50–75%), or Emerging (25–50%). Single-source findings are included only when the source is uniquely authoritative for that claim. All quantified figures are attributed to their named source. This brief reproduces no copyrighted content beyond short attributed quotes; it is a synthesis, not a redistribution. All original reports remain the property of their respective publishers.
+    </div>
+  </div>
+</footer>
+
+<div class="footer-bar">
+  <strong>ChefSecure Annual Convergence Brief 2026 — Finance Industry Focus</strong> &nbsp;|&nbsp; Generated May 12, 2026 &nbsp;|&nbsp; 14 Reports Consulted &nbsp;|&nbsp; Synthesis &amp; Analysis: ChefSecure Intelligence &nbsp;|&nbsp; This document is a synthesis of publicly available reports and is intended for internal cybersecurity risk management purposes only.
+</div>
+
+</body>
+</html>
